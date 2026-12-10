@@ -24,6 +24,8 @@ Tecnologias e tópicos abordados: **Microservices, Containers, Kubernetes, Cloud
 
  OpenTelemetry, Observabilidade, tecnologias cloud native, containers, Docker, Docker Compose, Kubernetes, Application Insights, Azure Monitor, Jaeger, Grafana, Grafana Tempo, Loki, Grafana Alloy, Zipkin, Elastic APM, .NET, ASP.NET Core, Java, Spring Boot, Apache Camel, Node.js, Visual Studio Code, Linux, Python, FastAPI...**
 
+Total de participantes: **350 pessoas (estimativa)** 
+
 Número de participantes - presencial: **200 pessoas (estimativa)**
 
 Número de participantes - online: **150 pessoas (estimativa)**
@@ -34,7 +36,7 @@ Local: **PRO MAGNO Centro de Eventos - Avenida Professora Ida Kolb, 513 - Jardim
 
 Esta palestra foi realizada em conjunto com meu amigo **Bruno Brito (Microsoft MVP, Docker Captain)**.
 
-Deixo aqui meus agradecimentos ao **Bruno Brito (Microsoft MVP, Docker Captain)**, à **Antonio Maniero (Microsoft MVP)**, ao **Alexandre Santos Costa (Microsoft)** e ao **Vinicius Clímaco (Microsoft MVP)**, que coordenaram a **trilha de APIs e Microservices** e nos deram todo o apoio para que palestrássemos nesta edição do **TDC**.
+Deixo aqui meus agradecimentos ao **Claudio Eduardo de Oliveira**, à **Damiana Costa**, ao **Sandro Giacomozzi** e ao **Vinicius Clímaco (Microsoft MVP)**, que coordenaram a **trilha de APIs e Microservices** e nos deram todo o apoio para que palestrássemos nesta edição do **TDC**.
 
 ---
 
