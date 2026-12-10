@@ -17,12 +17,7 @@ Evento: **TDC Summit São Paulo 2025**
 
 Data: **23/09/2026 (quarta-feira)**
 
-Tecnologias e tópicos abordados: **Microservices, Containers, Kubernetes, Cloud Computing, Cloud Native, Dapr, Docker, Engenharia de Software, 
-
-
-
-
- OpenTelemetry, Observabilidade, tecnologias cloud native, containers, Docker, Docker Compose, Kubernetes, Application Insights, Azure Monitor, Jaeger, Grafana, Grafana Tempo, Loki, Grafana Alloy, Zipkin, Elastic APM, .NET, ASP.NET Core, Java, Spring Boot, Apache Camel, Node.js, Visual Studio Code, Linux, Python, FastAPI...**
+Tecnologias e tópicos abordados: **Microservices, Containers, Kubernetes, Cloud Computing, Cloud Native, Dapr, Docker, Engenharia de Software, Observabilidade, Monitoramento, Redis, PostgreSQL, Inteligência Artificial, .NET, C#, ASP.NET Core, Microsoft Azure, Grafana, Prometheus, Tempo, OpenTelemetry, Loki, Azure Container Apps, Java, Node.js, Python, Linux...**
 
 Total de participantes: **350 pessoas (estimativa)** 
 
