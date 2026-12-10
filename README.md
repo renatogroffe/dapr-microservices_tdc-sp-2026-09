@@ -8,3 +8,29 @@ Diagramas utilizados nos slides: **https://github.com/renatogroffe/dapr-diagrama
 Exemplo utilizado durante a apresentação: **https://github.com/renatogroffe/aspnetcore10-dapr-statemanagement-otel-grafana_apicotacoesdolar**
 
 ---
+
+# Informações sobre o evento
+
+Título da apresentação: **Dapr + Microservices: descomplicando a implementação de aplicações com building blocks!**
+
+Evento: **TDC Summit São Paulo 2025**
+
+Data: **23/09/2026 (quarta-feira)**
+
+Tecnologias e tópicos abordados: **OpenTelemetry, Observabilidade, tecnologias cloud native, containers, Docker, Docker Compose, Kubernetes, Application Insights, Azure Monitor, Jaeger, Grafana, Grafana Tempo, Loki, Grafana Alloy, Zipkin, Elastic APM, .NET, ASP.NET Core, Java, Spring Boot, Apache Camel, Node.js, Visual Studio Code, Linux, Python, FastAPI...**
+
+Número de participantes: **200 pessoas (estimativa, presencial + online)**
+
+Site do evento: **https://thedevconf.com/tdc/2026/sao-paulo/trilha-apis-e-microservices**
+
+Local: **PRO MAGNO Centro de Eventos - Avenida Professora Ida Kolb, 513 - Jardim das Laranjeiras - São Paulo-SP - CEP: 02518-000**
+
+Esta palestra foi realizada em conjunto com meu amigo **Bruno Brito (Microsoft MVP, Docker Captain)**.
+
+Deixo aqui meus agradecimentos aos amigos **Bruno Brito (Microsoft MVP, Docker Captain)**, **Antonio Maniero (Microsoft MVP)**, **Alexandre Santos Costa (Microsoft)** e **Vinicius Clímaco (Microsoft MVP)**, que coordenaram a trilha de Arquitetura .NET e nos deram todo o apoio para que palestrássemos nesta edição do **TDC**.
+
+---
+
+![Renato e Bruno palestrando 1](img/dapr-07.jpeg)
+
+![Renato e Bruno palestrando 2](img/dapr-08.jpeg)
