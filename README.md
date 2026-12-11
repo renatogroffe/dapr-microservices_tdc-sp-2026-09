@@ -39,17 +39,18 @@ Deixo aqui meus agradecimentos ao **Claudio Eduardo de Oliveira**, à **Damiana 
 
 ![Renato e Bruno palestrando 2](img/dapr-32.jpg)
 
+![Renato e Bruno palestrando 3](img/dapr-39.jpg)
 
+![Renato e Bruno palestrando 4](img/dapr-37.jpg)
 
+![Renato e Bruno palestrando 5](img/dapr-07.jpeg)
 
-![Renato e Bruno palestrando 1](img/dapr-07.jpeg)
+![Renato e Bruno palestrando 6](img/dapr-08.jpeg)
 
-![Renato e Bruno palestrando 2](img/dapr-08.jpeg)
+![Renato e Bruno palestrando 7](img/dapr-09.jpeg)
 
-![Renato e Bruno palestrando 3](img/dapr-09.jpeg)
+![Renato e Bruno palestrando 8](img/dapr-10.jpeg)
 
-![Renato e Bruno palestrando 4](img/dapr-10.jpeg)
+![Renato e Bruno palestrando 9](img/dapr-11.jpeg)
 
-![Renato e Bruno palestrando 5](img/dapr-11.jpeg)
-
-![Renato e Bruno palestrando 5](img/dapr-12.jpeg)
+![Renato e Bruno palestrando 10](img/dapr-12.jpeg)
