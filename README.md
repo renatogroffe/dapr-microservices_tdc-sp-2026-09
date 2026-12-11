@@ -19,11 +19,11 @@ Data: **23/09/2026 (quarta-feira)**
 
 Tecnologias e tópicos abordados: **Microservices, Containers, Kubernetes, Cloud Computing, Cloud Native, Dapr, Docker, Engenharia de Software, Observabilidade, Monitoramento, Redis, PostgreSQL, Inteligência Artificial, .NET, C#, ASP.NET Core, Microsoft Azure, Grafana, Prometheus, Tempo, OpenTelemetry, Loki, Azure Container Apps, Java, Node.js, Python, Linux...**
 
-Total de participantes: **350 pessoas (estimativa)** 
+Total de participantes: **220 pessoas (estimativa)** 
 
-Número de participantes - presencial: **200 pessoas (estimativa)**
+Número de participantes - presencial: **120 pessoas (estimativa)**
 
-Número de participantes - online: **150 pessoas (estimativa)**
+Número de participantes - online: **100 pessoas (estimativa)**
 
 Site do evento: **https://thedevconf.com/tdc/2026/sao-paulo/trilha-apis-e-microservices**
 
