@@ -35,6 +35,13 @@ Deixo aqui meus agradecimentos ao **Claudio Eduardo de Oliveira**, à **Damiana 
 
 ---
 
+![Renato e Bruno palestrando 1](img/dapr-30.jpg)
+
+![Renato e Bruno palestrando 2](img/dapr-32.jpg)
+
+
+
+
 ![Renato e Bruno palestrando 1](img/dapr-07.jpeg)
 
 ![Renato e Bruno palestrando 2](img/dapr-08.jpeg)
@@ -44,3 +51,5 @@ Deixo aqui meus agradecimentos ao **Claudio Eduardo de Oliveira**, à **Damiana 
 ![Renato e Bruno palestrando 4](img/dapr-10.jpeg)
 
 ![Renato e Bruno palestrando 5](img/dapr-11.jpeg)
+
+![Renato e Bruno palestrando 5](img/dapr-12.jpeg)
