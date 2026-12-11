@@ -13,7 +13,7 @@ Exemplo utilizado durante a apresentação: **https://github.com/renatogroffe/as
 
 Título da apresentação: **Dapr + Microservices: descomplicando a implementação de aplicações com building blocks!**
 
-Evento: **TDC Summit São Paulo 2025**
+Evento: **TDC São Paulo 2026**
 
 Data: **23/09/2026 (quarta-feira)**
 
